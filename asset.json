@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.0.0/asset.schema.json",
+  "schema": 1,
+  "name": "tinned-iron",
+  "title": "Tinned iron",
+  "description": "Dull, stained tinned iron for Blender and Cycles.",
+  "version": "1.0.0",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/tinned-iron",
+  "blender": {
+    "tested": "5.3"
+  },
+  "sources": [
+    {
+      "title": "Metal 049C",
+      "author": "ambientCG",
+      "url": "https://ambientcg.com/a/Metal049C",
+      "license": "CC0-1.0",
+      "download": "https://ambientcg.com/get?file=Metal049C_8K-JPG.zip"
+    }
+  ]
+}
