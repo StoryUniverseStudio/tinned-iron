@@ -49,7 +49,7 @@ All textures were made by [ambientCG](https://ambientcg.com/) and released under
 
 | Used for | Texture | Original | Also listed at | Download used |
 |---|---|---|---|---|
-| Tinned iron | Metal 049C | [ambientCG](https://ambientcg.com/a/Metal049C) | [CC0 Textures](https://cc0-textures.com/t/cc0t-metal-049c) | [8K JPG](https://ambientcg.com/get?file=Metal049C_8K-JPG.zip) |
+| Tinned iron | Metal 049C | [ambientCG](https://ambientcg.com/a/Metal049C) | Not found | [8K JPG](https://ambientcg.com/get?file=Metal049C_8K-JPG.zip) |
 
 See [ambientCG's licence page](https://docs.ambientcg.com/license/) for their terms.
 
